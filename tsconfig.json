@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+      "target": "ESNext",                   // modern JavaScript output
+      "lib": ["DOM", "DOM.Iterable", "ESNext"],  // support browser APIs + ESNext features
+      "allowJs": true,                     // allow importing JS files
+      "skipLibCheck": true,                // speed up builds by skipping library checks
+      "esModuleInterop": true,             // for correct default imports of CommonJS modules
+      "allowSyntheticDefaultImports": true,
+      "strict": true,                      // enable all strict type-checking options
+      "forceConsistentCasingInFileNames": true,
+      "module": "ESNext",                  // ES modules
+      "moduleResolution": "Node",
+      "resolveJsonModule": true,
+      "isolatedModules": true,
+      "noEmit": true,                      // don't output compiled files (useful with React scripts)
+      "jsx": "react-jsx",                  // React 17+ JSX transform
+      "noFallthroughCasesInSwitch": true,
+      "noImplicitReturns": true,
+      "noUnusedLocals": true,
+      "noUnusedParameters": true
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", "dist"]
+  }
